@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>WebGIS Fasilitas Penanggulangan Banjir - Kota Pekalongan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="resources/ol.css">
+<link rel="stylesheet" href="resources/app.css">
+</head>
+<body>
+<aside id="side">
+  <header>
+    <h1>Sebaran Fasilitas Penanggulangan Banjir</h1>
+    <p>Kota Pekalongan</p>
+  </header>
+  <div class="search">
+    <input id="q" type="search" placeholder="Cari pompa, kecamatan, atau alamat" autocomplete="off" aria-label="Pencarian">
+    <ul id="res"></ul>
+  </div>
+  <div id="sc">
+    <h2>Layer peta</h2><div id="layers"></div>
+    <h2>Pompa banjir</h2><div id="pumps"></div>
+  </div>
+</aside>
+<div id="map"></div>
+<script src="resources/ol.js"></script>
+<script src="layers/BatasAdministrasiKecamatan_1.js"></script><script src="layers/KategorisasiJalan_2.js"></script><script src="layers/PompaBanjir_3.js"></script><script src="layers/DaerahIrigasiPermukaan_4.js"></script>
+<script src="resources/functions.js"></script>
+<script src="styles/BatasAdministrasiKecamatan_1_style.js"></script><script src="styles/KategorisasiJalan_2_style.js"></script><script src="styles/PompaBanjir_3_style.js"></script><script src="styles/DaerahIrigasiPermukaan_4_style.js"></script>
+<script src="layers/layers.js"></script>
+<script src="resources/app.js"></script>
+</body>
+</html>
